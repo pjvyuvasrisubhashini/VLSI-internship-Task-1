@@ -304,5 +304,3 @@ Overall, this task strengthened the understanding of combinational logic design,
 - **Verification:** Truth Table and Simulation
 
 ---
-
-**#VLSI #VerilogHDL #DigitalLogicDesign #CombinationalLogic #BooleanAlgebra #IntelQuartus #DigitalController #RTLDesign #FunctionalVerification #ECE**
